@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Noleggio a breve termine di macchinari professionali Idromarche. Idropulitrici, Lavasciuga, aspiratori industriali e molto altro. Disponibili da 1 giorno con consegna rapida e formazione inclusa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-nbreve">
+<!-- =================== NAVBAR =================== -->
+<header class="im-nav" id="imNav" role="banner">
+
+  <!-- Topbar utility -->
+  <div class="im-topbar" aria-label="Contatti rapidi">
+    <div class="container-xxl im-topbar-inner">
+      <div class="im-topbar-contacts">
+        <span><i class="bi bi-telephone-fill" aria-hidden="true"></i><strong>Monte San Vito:</strong>
+          <a href="tel:+390717451037">071 7451037</a></span>
+        <span class="im-sep" aria-hidden="true">|</span>
+        <span><i class="bi bi-telephone-fill" aria-hidden="true"></i><strong>Civitanova Marche:</strong>
+          <a href="tel:+3907331870097">0733 1870097</a></span>
+      </div>
+      <div class="im-topbar-right">
+        <a href="mailto:info@idromarche.it"><i class="bi bi-envelope-fill" aria-hidden="true"></i> info@idromarche.it</a>
+        <div class="im-topbar-social" aria-label="Social Idromarche">
+          <a href="https://www.instagram.com/idromarche_team" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com/idromarcheteam/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/company/idromarche-team-s-r-l/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main bar -->
+  <div class="im-main">
+    <div class="container-xxl im-main-inner">
+
+      <a href="/" class="im-brand" aria-label="Idromarche · Home">
+        <img src="https://i.ibb.co/ynRtK8Bc/Logo.png" alt="Idromarche · pulizia industriale Marche">
+      </a>
+
+      <nav aria-label="Navigazione principale" class="d-none d-lg-block">
+        <ul class="im-menu">
+          <li><a href="/pages/idromarche">Azienda</a></li>
+
+          <li>
+            <button type="button" aria-expanded="false" aria-controls="megaNoleggio" data-im-mega="megaNoleggio">
+              Noleggio <i class="bi bi-chevron-down im-caret" aria-hidden="true"></i>
+            </button>
+            <div class="im-mega" id="megaNoleggio" role="region" aria-label="Servizi di noleggio">
+              <div class="im-mega-grid">
+                <div>
+                  <h6>Soluzioni</h6>
+                  <ul>
+                    <li><a href="/pages/noleggio-lungo">
+                      <i class="bi bi-calendar-check" aria-hidden="true"></i>
+                      <span><strong>Lungo termine · 24-60 mesi</strong>
+                      <span>Canone fisso, manutenzione inclusa, 100% deducibile</span></span>
+                    </a></li>
+                    <li><a href="/pages/noleggio-breve">
+                      <i class="bi bi-lightning-charge" aria-hidden="true"></i>
+                      <span><strong>Breve termine · 1-30 giorni</strong>
+                      <span>Macchina pronta in 24h con consegna in cantiere</span></span>
+                    </a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <button type="button" aria-expanded="false" aria-controls="megaServizi" data-im-mega="megaServizi">
+              Servizi <i class="bi bi-chevron-down im-caret" aria-hidden="true"></i>
+            </button>
+            <div class="im-mega" id="megaServizi" role="region" aria-label="Servizi tecnici">
+              <div class="im-mega-grid">
+                <div>
+                  <h6>magazzino</h6>
+                  <ul>
+                    <li><a href=""><i class="bi bi-tools" aria-hidden="true"></i><span><strong>Ricambi</strong><span>100% certificati</span></span></a></li>
+                    <li><a href=""><i class="bi bi-gear-wide-connected" aria-hidden="true"></i><span><strong>Detergenza</strong><span>Per qualsiasi tipo di sporco</span></span></a></li>
+                    <li><a href=""><i class="bi bi-gear-wide-connected" aria-hidden="true"></i><span><strong>Attrezzatura Pulizia</strong><span>Per aiutarti a pulire meglio</span></span></a></li>
+                  </ul>
+                </div>
+                <div>
+                  <h6>supporto</h6>
+                  <ul>
+                    <li><a href=""><i class="bi bi-tools" aria-hidden="true"></i><span><strong>Assistenza tecnica</strong><span>Officina mobile in tutte le Marche</span></span></a></li>
+                    <li><a href=""><i class="bi bi-chat-square-text" aria-hidden="true"></i><span><strong>Consulenza gratuita</strong><span>Sopralluogo e analisi esigenze</span></span></a></li>
+                    <li><a href=""><i class="bi bi-tag" aria-hidden="true"></i><span><strong>Usato garantito</strong><span>Macchine revisionate certificate</span></span></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <button type="button" aria-expanded="false" aria-controls="megaServizi" data-im-mega="megaServizi">
+              Prodotti <i class="bi bi-chevron-down im-caret" aria-hidden="true"></i>
+            </button>
+          </li>
+          <li><a href="/pages/news">News</a></li>
+          <li><a href="/contatti.aspx">Contatti</a></li>
+        </ul>
+      </nav>
+
+      <div class="im-cta-group">
+        <a href="tel:+390717451037" class="im-cta im-cta-phone" aria-label="Chiama Idromarche">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i><span>Richiedi Assistenza</span>
+        </a>
+        <a href="/contatti.aspx" class="im-cta im-cta-primary">
+          <i class="bi bi-send-fill" aria-hidden="true"></i><span>Preventivo gratuito</span>
+        </a>
+        <button class="im-burger" type="button"
+                data-bs-toggle="offcanvas" data-bs-target="#imOffcanvas"
+                aria-controls="imOffcanvas" aria-label="Apri menu di navigazione">
+          <i class="bi bi-list" style="font-size:1.6rem" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Banner notifica (opzionale, rimuovi se non serve) 
+  <div class="im-notice" role="status">⚙ Sito web in aggiornamento · Servizio commerciale e assistenza sempre attivi</div>
+  -->
+</header>
+
+<!-- =================== OFFCANVAS MOBILE =================== -->
+<aside class="offcanvas offcanvas-end im-offcanvas" tabindex="-1" id="imOffcanvas" aria-labelledby="imOffcanvasLabel">
+  <div class="offcanvas-header">
+    <h2 class="h6 m-0 text-uppercase" id="imOffcanvasLabel" style="letter-spacing:.08em;color:#ffd400">Menu</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Chiudi menu"></button>
+  </div>
+
+  <div class="offcanvas-body d-flex flex-column">
+    <ul class="im-mobile-list">
+      <li><a href="/pages/idromarche">Azienda</a></li>
+
+      <li>
+        <button class="im-mobile-toggle" type="button" aria-expanded="false" aria-controls="msNoleggio" data-im-msub="msNoleggio">
+          Noleggio <i class="bi bi-chevron-down" aria-hidden="true"></i>
+        </button>
+        <ul class="im-mobile-sub" id="msNoleggio">
+          <li><a href="/pages/noleggio-lungo">Lungo termine · 24-60 mesi</a></li>
+          <li><a href="/pages/noleggio-breve">Breve termine · 1-30 giorni</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <button class="im-mobile-toggle" type="button" aria-expanded="false" aria-controls="msServizi" data-im-msub="msServizi">
+          Servizi <i class="bi bi-chevron-down" aria-hidden="true"></i>
+        </button>
+        <ul class="im-mobile-sub" id="msServizi">
+          <li><a href="">Assistenza tecnica</a></li>
+          <li><a href="">Consulenza gratuita</a></li>
+          <li><a href="">Usato garantito</a></li>
+          
+          <li><a href="">Ricambi originali</a></li>
+          <li><a href="">Detergenti</a></li>
+          <li><a href="">Attrezzature pulizia</a></li>
+        </ul>
+      </li>
+
+      <li><a href="/pages/news">News</a></li>
+      <li><a href="/contatti.aspx">Contatti</a></li>
+    </ul>
+
+    <div class="im-mobile-cta">
+      <a href="/contatti.aspx" class="im-cta im-cta-primary"><i class="bi bi-send-fill" aria-hidden="true"></i>Preventivo gratuito</a>
+      <a href="tel:+390717451037" class="im-cta im-cta-phone" aria-label="Chiama Idromarche">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i><span>Richiedi Assistenza</span>
+        </a>
+    </div>
+
+    <div class="im-mobile-contacts">
+      <div>
+        <strong>Monte San Vito</strong>
+        <a href="https://www.google.com/maps/place/Idromarche+Team/@43.5830265,13.3067526,17z/data=!4m14!1m7!3m6!1s0x132d9d08ff2c8c69:0x5ed6052677876299!2sIdromarche+Team!8m2!3d43.5830265!4d13.3067526!16s%2Fg%2F11b6j0scz0!3m5!1s0x132d9d08ff2c8c69:0x5ed6052677876299!8m2!3d43.5830265!4d13.3067526!16s%2Fg%2F11b6j0scz0?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D">Strada Provinciale 76, n.6/A</a><br>
+        <a href="tel:+390717451037">071 7451037</a>
+      </div>
+      <div>
+        <strong>Civitanova Marche</strong>
+        <a href="https://www.google.com/maps/place/IDROMARCHE+TEAM+SRL+-+CIVITANOVA+MARCHE/@43.2852463,13.6782166,17z/data=!4m6!3m5!1s0x133273e44d7e458d:0x9545dae0df29717b!8m2!3d43.2852463!4d13.6782166!16s%2Fg%2F11nftd4bsm?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D">Via Enzo Ferrari, 83 (Zona ind. A)</a><br>
+        <a href="tel:+3907331870097">0733 1870097</a>
+      </div>
+      <div>
+        <strong>Email</strong>
+        <a href="mailto:info@idromarche.it">info@idromarche.it</a>
+      </div>
+    </div>
+
+    <div class="im-mobile-social" aria-label="Social Idromarche">
+      <a href="https://www.instagram.com/idromarche_team" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a href="https://www.facebook.com/idromarcheteam/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+      <a href="https://www.linkedin.com/company/idromarche-team-s-r-l/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</aside>
+
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <span class="hero-tag"><span class="dot"></span> Noleggio a breve termine</span>
+        <h1>Il macchinario giusto, <span class="accent">solo per il tempo</span> che ti serve.</h1>
+        <p class="hero-sub">Idropulitrici, spazzatrici, lavapavimenti e molte altre attrezzature professionali a noleggio da un giorno a qualche settimana. Consegna in tutto il territorio marchigiano, formazione inclusa, nessuna sorpresa in fattura.</p>
+        <div class="hero-cta">
+          <a href="#cta" class="btn btn-primary">Verifica disponibilità <span class="arrow">→</span></a>
+          <a href="#catalogo" class="btn btn-outline">Esplora il catalogo</a>
+        </div>
+        <div class="hero-trust">
+          <div class="hero-trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Guida alla scelta gratuita
+          </div>
+          <div class="hero-trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Formazione inclusa
+          </div>
+          <div class="hero-trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Assistenza tecnica
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card hero-card-3">
+          <div class="hero-card-num">20+</div>
+          <div class="hero-card-label">Macchinari disponibili</div>
+        </div>
+        <br><br>
+        <div class="hero-card hero-card-2">
+          <div class="hero-card-label">A partire da</div>
+          <div class="hero-card-num">€50<span style="font-size:24px">/gg</span></div>
+          <br>
+          <div class="hero-card-label" style="text-decoration: underline; color:#0A0A0A;">Servizio su prenotazione</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COME FUNZIONA ===== -->
+<section class="steps">
+  <div class="container">
+    <div class="steps-head">
+      <span class="eyebrow dark">Come funziona</span>
+      <h2>Quattro passi e sei operativo</h2>
+      <p>Un processo trasparente pensato per privati, professionisti e aziende. Niente burocrazia inutile, solo macchinari pronti all'uso.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num"><span>1</span></div>
+        <h3>Scelta del macchinario</h3>
+        <p>Scegli il macchinario o richiedi una consulenza gratuita, ti aiutiamo a individuare l'attrezzatura più idonea.</p>
+      </div>
+      <div class="step">
+        <div class="step-num"><span>2</span></div>
+        <h3>Verifica disponibilità</h3>
+        <p>Indica le date di quando ne hai bisogno e ricevi conferma in poche ore con prezzo trasparente, tutto incluso.</p>
+      </div>
+      <div class="step">
+        <div class="step-num"><span>3</span></div>
+        <h3>Ritira o <br>ricevi in sede</h3>
+        <p>Vieni a ritirare in sede o richiedi la disponibilità della consegna. Formazione all'uso sempre inclusa.</p>
+      </div>
+      <div class="step">
+        <div class="step-num"><span>4</span></div>
+        <h3>Lavora e restituisci</h3>
+        <p>Usa il macchinario per il tempo concordato e restituiscilo o attendi il ritiro.<br>Facci sapere com'è andata.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CATALOGO  ===== -->
+<section class="catalog" id="catalogo">
+  <div class="container">
+    <div class="catalog-head">
+      <div class="catalog-head-text">
+        <span class="eyebrow dark">Categorie a noleggio</span>
+        <h2>Tutto il nostro parco macchine, per ogni tipo di lavoro</h2>
+        <p>Solo brand di alta qualità, costantemente revisionati e certificati. Esplora le categorie disponibili a noleggio e contattaci per scoprire i modelli specifici e le disponibilità.</p>
+      </div>
+    </div>
+
+    <div class="cat-grid">
+
+      <!-- CARD -->
+      <article class="cat-card">
+        <div class="cat-img">
+          <!-- INSERISCI QUI IL LINK DELL'IMMAGINE -->
+          <img src="https://www.idromarche.it/IMG/Pagine_HTML/NoleggioBreveTermine/Macchinari/Idropulitrici.jpg" alt="Idropulitrici">
+        </div>
+        <div class="cat-body">
+          <h3 class="cat-name">Idropulitrici</h3>
+          <p class="cat-desc">Acqua fredda o calda, alta pressione per pulizie tecniche e industriali.</p>
+        </div>
+      </article>
+
+      <article class="cat-card">
+        <div class="cat-img">
+          <img src="https://www.idromarche.it/IMG/Pagine_HTML/NoleggioBreveTermine/Macchinari/Lavapavimenti.jpg" alt="Lavapavimenti">
+        </div>
+        <div class="cat-body">
+          <h3 class="cat-name">Lavapavimenti</h3>
+          <p class="cat-desc">Lavasciuga uomo a terra o a bordo per superfici di qualsiasi dimensione.</p>
+        </div>
+      </article>
+
+      <article class="cat-card">
+        <div class="cat-img">
+          <img src="https://www.idromarche.it/IMG/Pagine_HTML/NoleggioBreveTermine/Macchinari/Spazzatrici.webp" alt="Spazzatrici">
+        </div>
+        <div class="cat-body">
+          <h3 class="cat-name">Spazzatrici</h3>
+          <p class="cat-desc">Uomo a terra e uomo a bordo, spazzatrici di ogni tipo per aree interne ed esterne.</p>
+        </div>
+      </article>
+
+      <article class="cat-card">
+        <div class="cat-img">
+          <img src="https://www.idromarche.it/IMG/Pagine_HTML/NoleggioBreveTermine/Macchinari/Monospazzole.jpg" alt="Monospazzole">
+        </div>
+        <div class="cat-body">
+          <h3 class="cat-name">Monospazzole</h3>
+          <p class="cat-desc">La soluzione ideale per lavaggi di fondo su pavimenti difficili da pulire.</p>
+        </div>
+      </article>
+
+      <article class="cat-card">
+        <div class="cat-img">
+          <img src="https://www.idromarche.it/IMG/Pagine_HTML/NoleggioBreveTermine/Macchinari/Lavatappezzerie.jpg" alt="Lavatappezzerie">
+        </div>
+        <div class="cat-body">
+          <h3 class="cat-name">Lavatappezzerie</h3>
+          <p class="cat-desc">Iniezione-estrazione per divani, tappeti, sedili auto e moquette.</p>
+        </div>
+      </article>
+
+      <article class="cat-card">
+        <div class="cat-img">
+          <img src="https://www.idromarche.it/IMG/Pagine_HTML/NoleggioBreveTermine/Macchinari/Macchine_Vapore.jpg" alt="Macchine a vapore">
+        </div>
+        <div class="cat-body">
+          <h3 class="cat-name">Macchine a vapore</h3>
+          <p class="cat-desc">Pulizia profonda, sanifica e igienizza, con o senza detergenti chimici.</p>
+        </div>
+      </article>
+
+      <article class="cat-card">
+        <div class="cat-img">
+          <img src="https://www.idromarche.it/IMG/Pagine_HTML/NoleggioBreveTermine/Macchinari/Aspiratori.jpg" alt="Aspiratori industriali">
+        </div>
+        <div class="cat-body">
+          <h3 class="cat-name">Aspiratori</h3>
+          <p class="cat-desc">Soluzione a 2 motori con aspirazione professionale.<br>Per solidi, liquidi e polveri.</p>
+        </div>
+      </article>
+
+      <article class="cat-card">
+        <div class="cat-img">
+          <img src="https://www.idromarche.it/IMG/Pagine_HTML/NoleggioBreveTermine/Macchinari/Riscaldatori.jpg" alt="Riscaldatori">
+        </div>
+        <div class="cat-body">
+          <h3 class="cat-name">Riscaldatori</h3>
+          <p class="cat-desc">Generatori d'aria calda a gasolio o elettrici, per aree difficili da riscaldare.</p>
+        </div>
+      </article>
+
+      <article class="cat-card">
+        <div class="cat-img">
+          <img src="https://www.idromarche.it/IMG/Pagine_HTML/NoleggioBreveTermine/Macchinari/Deumidificatori.jpg" alt="Deumidificatori">
+        </div>
+        <div class="cat-body">
+          <h3 class="cat-name">Deumidificatori</h3>
+          <p class="cat-desc">Controllo umidità per ambienti, restauri e zone post allagamento.</p>
+        </div>
+      </article>
+
+      <article class="cat-card">
+        <div class="cat-img">
+          <img src="https://www.idromarche.it/IMG/Pagine_HTML/NoleggioBreveTermine/Macchinari/Raffrescatori.jpg" alt="Raffrescatori">
+        </div>
+        <div class="cat-body">
+          <h3 class="cat-name">Raffrescatori</h3>
+          <p class="cat-desc">Raffrescamento evaporativo per spazi grandi, eventi e magazzini.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROMO BANNER (DINAMICA) ===== -->
+<section class="promo">
+  <div class="container">
+    <div class="promo-grid">
+      <div class="promo-card">
+        <div class="promo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        </div>
+        <div class="promo-text">
+          <span class="tag">Promo Weekend</span>
+          <h3>Noleggi del fine settimana</h3>
+          <p>Ritira il venerdì pomeriggio, o il sabato mattina, e restituisci lunedì mattina risparmiando rispetto al noleggio di 2 giorni. Ideale per lavori privati e piccoli interventi.</p>
+        </div>
+      </div>
+      <div class="promo-card alt">
+        <div class="promo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <div class="promo-text">
+          <span class="tag">Settimana Smart</span>
+          <h3>Noleggio di almeno 7 giorni</h3>
+          <p>Su tutti i macchinari: prenota per almeno una settimana e ottieni un risparmio rispetto alla tariffa base per 7 giorni.<br>Quando il lavoro da fare necessita di più tempo</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== A CHI SI RIVOLGE ===== -->
+<section class="audience">
+  <div class="container">
+    <div class="steps-head">
+      <span class="eyebrow dark">A chi si rivolge</span>
+      <h2>Pensato per chi ha bisogno di risultati, non di problemi</h2>
+    </div>
+    <div class="audience-grid">
+      <div class="audience-card">
+        <div class="audience-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4 8 4v14M9 9h.01M9 13h.01M9 17h.01M14 9h.01M14 13h.01M14 17h.01"/></svg>
+        </div>
+        <h3>Aziende</h3>
+        <p>Sostituisci macchinari fermi, gestisci picchi di lavoro o evita investimenti pesanti per progetti a tempo determinato. Fattura elettronica e referenti dedicati.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>Professionisti & Imprese</h3>
+        <p>Hai un cantiere temporaneo o un intervento specifico? Noleggia solo per la durata del lavoro e libera capitale per altri investimenti operativi.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0116 0v1"/></svg>
+        </div>
+        <h3>Privati</h3>
+        <p>Devi pulire il garage, lavare la facciata di casa o deumidificare una zona di casa? Affitta un macchinario professionale per il weekend al prezzo giusto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PERCHÉ NOLEGGIARE ===== -->
+<!--
+<section class="why">
+  <div class="container">
+    <div class="why-grid">
+      <div class="why-visual">
+        <div class="why-block why-block-1">
+          <div class="why-block-num">−70%</div>
+          <div class="why-block-label">Costi vs acquisto</div>
+        </div>
+        <div class="why-block why-block-2">
+          <div class="why-block-num">0</div>
+          <div class="why-block-label">Manutenzione a tuo carico</div>
+        </div>
+      </div>
+      <div class="why-content">
+        <span class="eyebrow dark">Perché scegliere il noleggio</span>
+        <h2>Tutti i vantaggi, nessuna delle complicazioni</h2>
+        <ul class="why-list">
+          <li>
+            <strong>Risparmio reale e immediato</strong>
+            <span>Niente investimenti, niente ammortamenti, niente capitale fermo. Paghi solo quello che usi.</span>
+          </li>
+          <li>
+            <strong>Solo macchinari di qualità</strong>
+            <span>Brand professionali, costantemente controllati e revisionati per restituirti risultati concreti.</span>
+          </li>
+          <li>
+            <strong>Formazione inclusa</strong>
+            <span>Ti spieghiamo come utilizzare ogni macchinario al meglio, in totale sicurezza.</span>
+          </li>
+          <li>
+            <strong>Risultati immediati</strong>
+            <span>Completi il lavoro senza perdere tempo cercando il fornitore o aspettando consegne lunghe.</span>
+          </li>
+          <li>
+            <strong>Nessuna gestione</strong>
+            <span>Niente manutenzione, niente assistenza, niente magazzino. Lavori e basta.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+-->
+<!-- ===== CTA FINALE ===== -->
+<section class="cta" id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <span class="eyebrow">Verifica disponibilità</span>
+      <h2>Hai un macchinario in mente? <span class="accent">Scopri se è libero</span> nelle tue date.</h2>
+      <p class="cta-sub">Raccontaci di cosa hai bisogno e per quando: ti rispondiamo entro poche ore con conferma di disponibilità, prezzo trasparente tutto-incluso e dettagli per ritiro o consegna.</p>
+      <div class="cta-action">
+        <a href="https://www.idromarche.it/contatti" target="_blank" rel="noopener" class="btn btn-primary">Richiedi disponibilità <span class="arrow">→</span></a>
+      </div>
+      <div class="cta-contacts">
+        <div class="cta-contact">
+          <div class="cta-contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="cta-contact-label">Telefono</div>
+            <a href="tel:+390717451037">+39 071 7451037</a>
+          </div>
+        </div>
+        <div class="cta-contact">
+          <div class="cta-contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg>
+          </div>
+          <div>
+            <div class="cta-contact-label">Email</div>
+            <a href="mailto:info@idromarche.it">info@idromarche.it</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== FAQ (DINAMICA) ===== -->
+<section class="faq">
+  <div class="container">
+    <div class="faq-grid">
+      <div class="faq-intro">
+        <span class="eyebrow dark">Domande frequenti</span>
+        <h2>Tutto quello che devi sapere prima di noleggiare</h2>
+        <p>Abbiamo raccolto le domande più comuni di chi noleggia per la prima volta con noi. Se non trovi la risposta che cerchi, contattaci: ti risponderemo subito.</p>
+        <div class="faq-help">
+          <h4>Hai un dubbio specifico?</h4>
+          <p>Il nostro team tecnico è a tua disposizione per consigliarti il macchinario giusto per il tuo lavoro.</p>
+          <a href="tel:+390717451037">Chiamaci al 071 7451037 </a>
+        </div>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <details>
+            <summary>Qual è la durata minima e massima del noleggio?<div class="faq-icon"><span>+</span></div></summary>
+            <div class="faq-answer">La durata minima è di <strong>1 giorno lavorativo</strong>, mentre il noleggio a breve termine arriva fino a <strong>30 giorni</strong>. Per esigenze più lunghe abbiamo formule dedicate di <a href="https://www.idromarche.it/pages/noleggio-lungo" style="color: #E6C009; text-decoration: underline;">noleggio a lungo termine </a> con condizioni economiche ancora più vantaggiose.</div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary>Servono documenti particolari per noleggiare?<div class="faq-icon"><span>+</span></div></summary>
+            <div class="faq-answer">Per i <strong>privati</strong> bastano carta d'identità e codice fiscale. Per <strong>aziende e partite IVA</strong> richiediamo i dati aziendali che vengono registrati la prima volta e poi salvati. Tutto si gestisce in pochi minuti, anche via email prima del ritiro.</div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary>È previsto un deposito cauzionale?<div class="faq-icon"><span>+</span></div></summary>
+            <div class="faq-answer">No. Non chiediamo alcun deposito cauzionale. Tuttavia, come da contratto, richiediamo il pagamento di una penale di <strong>in caso di perdita e/o di deterioramento</strong> del macchinario, o se viene riconsegnato con <strong>serbatoi pieni e corpo macchina sporco</strong>. </div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary>Consegnate presso il cliente o devo ritirare in sede?<div class="faq-icon"><span>+</span></div></summary>
+            <div class="faq-answer">Entrambe le opzioni sono disponibili per i macchinari più grandi. Il <strong>ritiro in sede</strong> è gratuito e va effettuato con mezzi adeguati al macchinario, mentre la <strong>consegna presso la sede del cliente</strong> ha un costo  in base alla distanza.</div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary>Cosa succede se il macchinario si rompe durante l'uso?<div class="faq-icon"><span>+</span></div></summary>
+            <div class="faq-answer">Valutiamo insieme al cliente il danno, analizziamo le cause e, se il danno è causato da un uso improprio, stimiamo i costi di riparazione dovuti: <strong>Tutto è chiaro fin da subito nel contratto.</strong></div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary>I materiali di consumo sono inclusi?<div class="faq-icon"><span>+</span></div></summary>
+            <div class="faq-answer">Detergenti e materiali di consumo specifici possono essere <strong>acquistati separatamente</strong> al momento del ritiro.</div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary>Serve essere esperti per usare i macchinari?<div class="faq-icon"><span>+</span></div></summary>
+            <div class="faq-answer">Dipende dal macchinario. In ogni caso al momento del ritiro o della consegna ti spieghiamo <strong>come usare il macchinario in totale sicurezza</strong>, ti informiamo sui DPI consigliati e restiamo a disposizione telefonicamente per qualsiasi dubbio. La formazione è <strong>sempre inclusa</strong>.</div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary>Posso prolungare il noleggio se mi serve più tempo?<div class="faq-icon"><span>+</span></div></summary>
+            <div class="faq-answer">Sì, basta avvisarci con almeno <strong>24 ore di preavviso</strong>. Se il macchinario è disponibile, prolunghiamo subito il contratto applicando lo stesso tariffario giornaliero.</div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary>Quali sono i metodi di pagamento accettati?<div class="faq-icon"><span>+</span></div></summary>
+            <div class="faq-answer">Accettiamo <strong>contanti, bancomat, carte di credito e bonifico bancario</strong>. Per i clienti aziendali con storico è possibile concordare il metodo di pagamento.</div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary>Posso annullare la prenotazione?<div class="faq-icon"><span>+</span></div></summary>
+            <div class="faq-answer">Sì, puoi annullare <strong>gratuitamente</strong> prima della data di ritiro, con un preavviso di 24 ore.</div>
+          </details>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="im-footer" role="contentinfo">
+  <div class="im-footer__inner">
+
+    <!-- NEWSLETTER 
+    <section class="im-newsletter" aria-labelledby="nl-title">
+      <div>
+        <span class="im-newsletter__eyebrow">NEWSLETTER · 4.000+ ISCRITTI</span>
+        <h2 id="nl-title" class="im-newsletter__title">Resta aggiornato<br>sul mondo Idromarche</h2>
+        <p class="im-newsletter__text">
+          Unisciti a oltre <strong>4.000 professionisti</strong> che ricevono in anteprima promozioni,
+          aggiornamenti di settore e novità sui macchinari professionali. Una sola email al mese, zero spam.
+        </p>
+      </div>
+      <form class="im-newsletter__form" action="#" method="post" novalidate>
+        <div class="im-newsletter__row">
+          <input
+            type="email"
+            class="im-newsletter__input"
+            placeholder="Inserisci la tua e-mail aziendale"
+            aria-label="Indirizzo e-mail"
+            required>
+          <button type="submit" class="im-newsletter__btn">
+            Iscriviti
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+        <label class="im-newsletter__consent">
+          <input type="checkbox" required>
+          <span>Dichiaro di aver letto e accettato l’<a href="/privacy-policy">informativa sul trattamento dei dati personali</a>.</span>
+        </label>
+      </form>
+    </section>-->
+
+    <!-- MAIN GRID -->
+    <div class="im-grid">
+
+      <!-- BRAND -->
+      <div class="im-about-col">
+        <a style="display: block; text-align: left;">
+          <img src="https://i.ibb.co/ynRtK8Bc/Logo.png" alt="Idromarche · pulizia industriale Marche" style="width: 350px; height: auto;">
+        </a>
+        <p class="im-about">
+          Da oltre 30 anni partner di aziende, industrie e professionisti nel cleaning professionale.
+          Vendita, noleggio, assistenza tecnica e consulenza su macchinari di pulizia industriale.
+        </p>
+        <div class="im-social" aria-label="Social Idromarche">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M13 22v-8h3l1-4h-4V7.5c0-1.2.4-2 2-2h2V2.2C16.7 2.1 15.7 2 14.5 2 11.8 2 10 3.7 10 6.7V10H7v4h3v8h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 8.5 2.6 8.9 2.6 12s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8.1a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zm6.3-8.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4V9.5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- CONTATTI -->
+      <div class="im-col">
+        <h4>Contatti</h4>
+        <div class="im-sede">
+          <span class="im-sede__label">E-mail</span>
+          <p><a href="mailto:info@idromarche.it">info@idromarche.it</a></p>
+        </div>
+
+        <div class="im-sede">
+          <span class="im-sede__label">Sede legale e operativa</span>
+          <div class="im-sede__city">Monte San Vito (AN)</div>
+          <p>
+            Via Strada Provinciale 76 n. 6/A<br>
+            60037 — Monte San Vito (AN)<br>
+            <a href="tel:+390717451037">Tel. +39 071 7451037</a><br>
+            Fax +39 071 7451029
+          </p>
+        </div>
+
+        <div class="im-sede">
+          <span class="im-sede__label">Sede operativa</span>
+          <div class="im-sede__city">Civitanova Marche (MC)</div>
+          <p>
+            Via Enzo Ferrari 83 — Z. Ind. A<br>
+            62012 — Civitanova Marche (MC)<br>
+            <a href="tel:+390733187097">Tel. +39 0733 187 0097</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- LINK RAPIDI -->
+      <div class="im-col">
+        <h4>Link rapidi</h4>
+        <ul class="im-links">
+          <li><a href="/azienda">Azienda</a></li>
+          <li><a href="/noleggio-lungo-termine">Noleggio lungo termine</a></li>
+          <li><a href="/noleggio-breve-termine">Noleggio breve termine</a></li>
+          <li><a href="/vendita">Vendita macchinari</a></li>
+          <li><a href="/assistenza">Assistenza tecnica</a></li>
+          <li><a href="/ricambi">Ricambi e detergenti</a></li>
+          <li><a href="/contatti">Contatti</a></li>
+        </ul>
+      </div>
+
+      <!-- SETTORI / SERVIZI 
+      <div class="im-col">
+        <h4>Settori serviti</h4>
+        <ul class="im-links">
+          <li><a href="/settori/industria">Industria</a></li>
+          <li><a href="/settori/logistica">Logistica e magazzini</a></li>
+          <li><a href="/settori/automotive">Automotive</a></li>
+          <li><a href="/settori/gdo">GDO e retail</a></li>
+          <li><a href="/settori/edilizia">Edilizia</a></li>
+          <li><a href="/settori/imprese-pulizia">Imprese di pulizia</a></li>
+          <li><a href="/settori/pubblica-amministrazione">Pubblica amministrazione</a></li>
+        </ul>
+      </div>-->
+
+    </div>
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="im-bottom">
+    <div class="im-bottom__inner">
+      <div class="im-legal">
+        © 2026 <strong>Idromarche Team srl unipersonale</strong> · C.F./P.IVA 02605230420 · Capitale Sociale Versato € 25.000 i.v.<br>
+        Iscrizione CC.I.AA di Ancona — REA n. 200939 del 13/09/2013
+      </div>
+      <nav class="im-policy" aria-label="Policy legali">
+        <a href="https://www.idromarche.it/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>
+        <a href="https://www.idromarche.it/cookie-policy" target="_blank" rel="noopener">Cookie Policy</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  (function(){
+    const nav = document.getElementById('imNav');
+
+    /* --- Scroll: ombra + auto-hide intelligente --- */
+    let lastY = window.scrollY;
+    let ticking = false;
+    function onScroll(){
+      const y = window.scrollY;
+      nav.classList.toggle('is-scrolled', y > 8);
+      // auto-hide solo dopo 200px e solo se nessun mega-menu è aperto
+      const megaOpen = document.querySelector('.im-mega.show');
+      if (!megaOpen && y > 200){
+        if (y > lastY + 6) nav.classList.add('is-hidden');
+        else if (y < lastY - 6) nav.classList.remove('is-hidden');
+      } else {
+        nav.classList.remove('is-hidden');
+      }
+      lastY = y;
+      ticking = false;
+    }
+    window.addEventListener('scroll', () => {
+      if (!ticking){ requestAnimationFrame(onScroll); ticking = true; }
+    }, {passive:true});
+
+    /* --- Mega menu desktop (hover + click + ESC + click esterno) --- */
+    const triggers = document.querySelectorAll('[data-im-mega]');
+    function closeAllMega(except){
+      document.querySelectorAll('.im-mega.show').forEach(m => {
+        if (m === except) return;
+        m.classList.remove('show');
+        const t = document.querySelector('[data-im-mega="'+m.id+'"]');
+        if (t) t.setAttribute('aria-expanded','false');
+      });
+    }
+    triggers.forEach(btn => {
+      const id = btn.getAttribute('data-im-mega');
+      const mega = document.getElementById(id);
+      const li = btn.closest('li');
+
+      btn.addEventListener('click', e => {
+        e.preventDefault();
+        const open = mega.classList.contains('show');
+        closeAllMega(open ? null : mega);
+        mega.classList.toggle('show', !open);
+        btn.setAttribute('aria-expanded', String(!open));
+      });
+      li.addEventListener('mouseenter', () => {
+        closeAllMega(mega);
+        mega.classList.add('show');
+        btn.setAttribute('aria-expanded','true');
+      });
+      li.addEventListener('mouseleave', () => {
+        mega.classList.remove('show');
+        btn.setAttribute('aria-expanded','false');
+      });
+    });
+    document.addEventListener('click', e => {
+      if (!e.target.closest('.im-menu')) closeAllMega();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeAllMega();
+    });
+
+    /* --- Sub-menu mobile (offcanvas) --- */
+    document.querySelectorAll('[data-im-msub]').forEach(btn => {
+      const sub = document.getElementById(btn.getAttribute('data-im-msub'));
+      btn.addEventListener('click', () => {
+        const open = sub.classList.toggle('show');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    });
+  })();
+</script>
+</body>
+</html>

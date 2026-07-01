@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idromarche · Navbar industriale premium</title>
+<meta name="description" content="Idromarche · noleggio, vendita e assistenza macchine pulizia industriale nelle Marche.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<style>
+  /* ===========================================================
+     IDROMARCHE · NAVBAR
+     - Spigoli vivi (no border-radius), palette giallo/rosso/nero
+     - Topbar utility + main bar con mega-menu + offcanvas mobile
+     - Compatibile Bootstrap 5.3, accessibile, performante
+     =========================================================== */
+  :root{
+    --im-black:#0d0d0d;
+    --im-ink:#1a1a1a;
+    --im-white:#ffffff;
+    --im-bg:#f5f3ee;
+    --im-line:#e6e3dc;
+    --im-muted:#6b6b6b;
+    --im-yellow:#ffd400;
+    --im-yellow-2:#f5c400;
+    --im-red:#d92121;
+    --im-red-2:#b81818;
+    --im-shadow:0 6px 24px rgba(0,0,0,.08);
+    --im-nav-h-top:38px;
+    --im-nav-h-main:84px;
+    --im-nav-h-main-sm:64px;
+  }
+
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Montserrat",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    background:var(--im-bg);
+    color:var(--im-ink);
+    /* compensa la navbar fixed per evitare overlay sul contenuto */
+    padding-top:calc(var(--im-nav-h-top) + var(--im-nav-h-main));
+  }
+  @media (max-width: 991.98px){
+    body{padding-top:calc(var(--im-nav-h-top) + var(--im-nav-h-main-sm));}
+  }
+  @media (max-width: 575.98px){
+    body{padding-top:var(--im-nav-h-main-sm);}
+  }
+
+  a{text-decoration:none}
+
+  /* ---------- Wrapper fixed ---------- */
+  .im-nav{
+    position:fixed;inset:0 0 auto 0;z-index:1040;
+    background:var(--im-white);
+    border-bottom:1px solid var(--im-line);
+    transition:box-shadow .25s ease, transform .25s ease;
+  }
+  .im-nav.is-scrolled{box-shadow:var(--im-shadow)}
+  .im-nav.is-hidden{transform:translateY(-100%)}
+
+  /* ---------- Topbar utility ---------- */
+  .im-topbar{
+    background:var(--im-black);
+    color:#dcdcdc;
+    font-size:.78rem;
+    line-height:1;
+  }
+  .im-topbar .im-topbar-inner{
+    height:var(--im-nav-h-top);
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;
+  }
+  .im-topbar a{color:#dcdcdc;transition:color .2s ease}
+  .im-topbar a:hover,.im-topbar a:focus-visible{color:var(--im-yellow)}
+  .im-topbar .im-sep{opacity:.35;margin:0 .5rem}
+  .im-topbar-contacts{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+  .im-topbar-contacts strong{color:var(--im-yellow);font-weight:700;letter-spacing:.02em}
+  .im-topbar-contacts .bi{color:var(--im-yellow);font-size:.95rem;margin-right:.35rem}
+  .im-topbar-right{display:flex;align-items:center;gap:1.25rem}
+  .im-topbar-social{display:flex;align-items:center;gap:.25rem}
+  .im-topbar-social a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:28px;height:28px;color:#bdbdbd;
+  }
+  .im-topbar-social a:hover{background:var(--im-yellow);color:var(--im-black)}
+  @media (max-width:575.98px){
+    .im-topbar{display:none} /* su mobile mostriamo i contatti dentro l'offcanvas */
+  }
+
+  /* ---------- Main bar ---------- */
+  .im-main{
+    background:var(--im-white);
+  }
+  .im-main-inner{
+    height:var(--im-nav-h-main);
+    display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
+    transition:height .2s ease;
+  }
+  .im-nav.is-scrolled .im-main-inner{height:var(--im-nav-h-main-sm)}
+  @media (max-width:991.98px){
+    .im-main-inner{height:var(--im-nav-h-main-sm)}
+  }
+
+  .im-brand{display:inline-flex;align-items:center;gap:.75rem;flex-shrink:0}
+  .im-brand img{height:48px;width:auto;display:block;transition:height .2s ease}
+  .im-nav.is-scrolled .im-brand img{height:40px}
+  @media (max-width:991.98px){.im-brand img{height:40px}}
+
+  /* ---------- Menu desktop ---------- */
+  .im-menu{
+    display:flex;align-items:center;gap:.25rem;
+    list-style:none;margin:0;padding:0;
+  }
+  .im-menu > li{position:relative}
+  .im-menu > li > a,
+  .im-menu > li > button{
+    display:inline-flex;align-items:center;gap:.35rem;
+    padding:.85rem 1rem;
+    color:var(--im-ink);
+    font-weight:700;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;
+    background:transparent;border:0;
+    position:relative;cursor:pointer;
+  }
+  .im-menu > li > a::after,
+  .im-menu > li > button::after{
+    content:"";position:absolute;left:1rem;right:1rem;bottom:.55rem;height:2px;
+    background:var(--im-yellow);transform:scaleX(0);transform-origin:left;
+    transition:transform .25s ease;
+  }
+  .im-menu > li > a:hover::after,
+  .im-menu > li > a:focus-visible::after,
+  .im-menu > li > button:hover::after,
+  .im-menu > li > button[aria-expanded="true"]::after,
+  .im-menu > li.is-active > a::after{transform:scaleX(1)}
+  .im-menu > li > a:focus-visible,
+  .im-menu > li > button:focus-visible{outline:2px solid var(--im-yellow);outline-offset:-2px}
+
+  .im-caret{font-size:.7rem;transition:transform .2s ease}
+  .im-menu > li > button[aria-expanded="true"] .im-caret{transform:rotate(180deg)}
+
+  /* ---------- Mega menu ---------- */
+  .im-mega{
+    position:absolute;top:100%;left:50%;transform:translate(-50%,8px);
+    min-width:560px;max-width:760px;
+    background:var(--im-white);
+    border-top:3px solid var(--im-yellow);
+    box-shadow:var(--im-shadow);
+    padding:1.25rem 1.25rem 1rem;
+    opacity:0;visibility:hidden;pointer-events:none;
+    transition:opacity .18s ease, transform .18s ease;
+    z-index:50;
+  }
+  .im-mega.show{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}
+  .im-mega-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+  .im-mega h6{
+    font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--im-muted);margin:0 0 .5rem;font-weight:800;
+  }
+  .im-mega ul{list-style:none;margin:0;padding:0}
+  .im-mega li a{
+    display:flex;align-items:flex-start;gap:.65rem;
+    padding:.55rem .5rem;color:var(--im-ink);
+    border-left:2px solid transparent;
+    transition:background .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .im-mega li a:hover,.im-mega li a:focus-visible{
+    background:var(--im-bg);border-left-color:var(--im-red);color:var(--im-black);
+  }
+  .im-mega li a .bi{color:var(--im-red);font-size:1.1rem;margin-top:.1rem}
+  .im-mega li a strong{display:block;font-size:.88rem;font-weight:700;line-height:1.2}
+  .im-mega li a span{display:block;font-size:.75rem;color:var(--im-muted);margin-top:.15rem}
+
+  /* ---------- CTA ---------- */
+  .im-cta-group{display:flex;align-items:center;gap:.5rem;flex-shrink:0}
+  .im-cta{
+    display:inline-flex;align-items:center;gap:.5rem;
+    padding:.7rem 1.1rem;
+    font-weight:800;font-size:.82rem;letter-spacing:.05em;text-transform:uppercase;
+    border:0;cursor:pointer;
+    transition:transform .15s ease, background .2s ease, color .2s ease;
+  }
+  .im-cta-primary{background:var(--im-yellow);color:var(--im-black)}
+  .im-cta-primary:hover,.im-cta-primary:focus-visible{background:var(--im-yellow-2);color:var(--im-black);transform:translateY(-1px)}
+  .im-cta-ghost{background:transparent;color:var(--im-ink);border:2px solid var(--im-ink)}
+  .im-cta-ghost:hover,.im-cta-ghost:focus-visible{background:var(--im-ink);color:var(--im-white)}
+  .im-cta-phone{background:var(--im-red);color:var(--im-white)}
+  .im-cta-phone:hover,.im-cta-phone:focus-visible{background:var(--im-red-2);color:var(--im-white)}
+  .im-cta:focus-visible{outline:2px solid var(--im-black);outline-offset:2px}
+
+  @media (max-width:1199.98px){
+    .im-cta-ghost{display:none}
+  }
+ @media (max-width:991.98px){
+  /* Solo i pulsanti presenti nella navbar */
+  .im-cta-group .im-cta-primary span,
+  .im-cta-group .im-cta-phone span{
+      display:none;
+  }
+  .im-cta-group .im-cta{
+      padding:.6rem .75rem;
+  }
+}
+  @media (max-width:575.98px){
+    .im-cta-group .im-cta-phone{display:none} /* nasconde solo il pulsante della navbar */
+    .im-cta-primary{padding:.55rem .7rem}
+  }
+
+  /* ---------- Burger mobile ---------- */
+  .im-burger{
+    width:44px;height:44px;display:none;align-items:center;justify-content:center;
+    background:var(--im-black);color:var(--im-white);border:0;
+  }
+  .im-burger:hover,.im-burger:focus-visible{background:var(--im-yellow);color:var(--im-black);outline:none}
+  @media (max-width:991.98px){.im-burger{display:inline-flex}}
+
+  /* ---------- Offcanvas mobile ---------- */
+  .im-offcanvas{
+    background:var(--im-black);color:var(--im-white);
+    border:0;width:min(360px,92vw);
+  }
+  .im-offcanvas .offcanvas-header{
+    border-bottom:1px solid rgba(255,255,255,.08);padding:1rem 1.25rem;
+  }
+  .im-offcanvas .btn-close{filter:invert(1) grayscale(1) brightness(2)}
+  .im-offcanvas .offcanvas-body{padding:0}
+  .im-mobile-list{list-style:none;margin:0;padding:0}
+  .im-mobile-list a,
+  .im-mobile-list .im-mobile-toggle{
+    display:flex;align-items:center;justify-content:space-between;gap:.5rem;width:100%;
+    padding:1rem 1.25rem;color:var(--im-white);background:transparent;border:0;
+    font-weight:700;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;
+    border-bottom:1px solid rgba(255,255,255,.06);text-align:left;cursor:pointer;
+  }
+  .im-mobile-list a:hover,.im-mobile-list .im-mobile-toggle:hover,
+  .im-mobile-list a:focus-visible,.im-mobile-list .im-mobile-toggle:focus-visible{
+    background:rgba(255,255,255,.05);color:var(--im-yellow);outline:none;
+  }
+  .im-mobile-sub{
+    list-style:none;margin:0;padding:0;
+    background:#161616;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .im-mobile-sub.show{max-height:500px}
+  .im-mobile-sub a{
+    padding:.85rem 1.25rem .85rem 2.25rem;font-size:.85rem;font-weight:600;color:#cfcfcf;
+    border-bottom:1px solid rgba(255,255,255,.04);
+  }
+  .im-mobile-sub a::before{content:"›";color:var(--im-yellow);margin-right:.6rem;font-weight:800}
+  .im-mobile-toggle .bi{transition:transform .25s ease;color:var(--im-yellow)}
+  .im-mobile-toggle[aria-expanded="true"] .bi{transform:rotate(180deg)}
+
+  .im-mobile-cta{padding:1.25rem;display:grid;gap:.5rem}
+  .im-mobile-cta .im-cta{justify-content:center;width:100%}
+  .im-mobile-contacts{
+    padding:1.25rem;border-top:1px solid rgba(255,255,255,.08);
+    font-size:.8rem;color:#bdbdbd;display:grid;gap:.6rem;
+  }
+  .im-mobile-contacts a{color:#fff}
+  .im-mobile-contacts strong{color:var(--im-yellow);display:block;font-size:.7rem;letter-spacing:.1em;margin-bottom:.15rem;text-transform:uppercase}
+  .im-mobile-social{display:flex;gap:.5rem;padding:0 1.25rem 1.5rem}
+  .im-mobile-social a{
+    width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;
+    background:#1f1f1f;color:#fff;
+  }
+  .im-mobile-social a:hover{background:var(--im-yellow);color:var(--im-black)}
+
+  /* ---------- Banner notifica ---------- */
+  .im-notice{
+    background:var(--im-red);color:#fff;font-size:.78rem;font-weight:700;
+    letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:.45rem 1rem;
+  }
+
+  /* ---------- Demo content ---------- */
+  .demo{padding:3rem 1rem;max-width:960px;margin:0 auto;color:#444;line-height:1.6}
+  .demo h1{font-weight:900;letter-spacing:-.01em}
+</style>
+</head>
+<body>
+
+<!-- =================== NAVBAR =================== -->
+<header class="im-nav" id="imNav" role="banner">
+
+  <!-- Topbar utility -->
+  <div class="im-topbar" aria-label="Contatti rapidi">
+    <div class="container-xxl im-topbar-inner">
+      <div class="im-topbar-contacts">
+        <span><i class="bi bi-telephone-fill" aria-hidden="true"></i><strong>Monte San Vito:</strong>
+          <a href="tel:+390717451037">071 7451037</a></span>
+        <span class="im-sep" aria-hidden="true">|</span>
+        <span><i class="bi bi-telephone-fill" aria-hidden="true"></i><strong>Civitanova Marche:</strong>
+          <a href="tel:+3907331870097">0733 1870097</a></span>
+      </div>
+      <div class="im-topbar-right">
+        <a href="mailto:info@idromarche.it"><i class="bi bi-envelope-fill" aria-hidden="true"></i> info@idromarche.it</a>
+        <div class="im-topbar-social" aria-label="Social Idromarche">
+          <a href="https://www.instagram.com/idromarche_team" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com/idromarcheteam/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/company/idromarche-team-s-r-l/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main bar -->
+  <div class="im-main">
+    <div class="container-xxl im-main-inner">
+
+      <a href="/" class="im-brand" aria-label="Idromarche · Home">
+        <img src="https://i.ibb.co/ynRtK8Bc/Logo.png" alt="Idromarche · pulizia industriale Marche">
+      </a>
+
+      <nav aria-label="Navigazione principale" class="d-none d-lg-block">
+        <ul class="im-menu">
+          <li><a href="/pages/idromarche">Azienda</a></li>
+
+          <li>
+            <button type="button" aria-expanded="false" aria-controls="megaNoleggio" data-im-mega="megaNoleggio">
+              Noleggio <i class="bi bi-chevron-down im-caret" aria-hidden="true"></i>
+            </button>
+            <div class="im-mega" id="megaNoleggio" role="region" aria-label="Servizi di noleggio">
+              <div class="im-mega-grid">
+                <div>
+                  <h6>Soluzioni</h6>
+                  <ul>
+                    <li><a href="/pages/noleggio-lungo">
+                      <i class="bi bi-calendar-check" aria-hidden="true"></i>
+                      <span><strong>Lungo termine · 24-60 mesi</strong>
+                      <span>Canone fisso, manutenzione inclusa, 100% deducibile</span></span>
+                    </a></li>
+                    <li><a href="/pages/noleggio-breve">
+                      <i class="bi bi-lightning-charge" aria-hidden="true"></i>
+                      <span><strong>Breve termine · 1-30 giorni</strong>
+                      <span>Macchina pronta in 24h con consegna in cantiere</span></span>
+                    </a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <button type="button" aria-expanded="false" aria-controls="megaServizi" data-im-mega="megaServizi">
+              Servizi <i class="bi bi-chevron-down im-caret" aria-hidden="true"></i>
+            </button>
+            <div class="im-mega" id="megaServizi" role="region" aria-label="Servizi tecnici">
+              <div class="im-mega-grid">
+                <div>
+                  <h6>magazzino</h6>
+                  <ul>
+                    <li><a href=""><i class="bi bi-tools" aria-hidden="true"></i><span><strong>Ricambi</strong><span>100% certificati</span></span></a></li>
+                    <li><a href=""><i class="bi bi-gear-wide-connected" aria-hidden="true"></i><span><strong>Detergenza</strong><span>Per qualsiasi tipo di sporco</span></span></a></li>
+                    <li><a href=""><i class="bi bi-gear-wide-connected" aria-hidden="true"></i><span><strong>Attrezzatura Pulizia</strong><span>Per aiutarti a pulire meglio</span></span></a></li>
+                  </ul>
+                </div>
+                <div>
+                  <h6>supporto</h6>
+                  <ul>
+                    <li><a href=""><i class="bi bi-tools" aria-hidden="true"></i><span><strong>Assistenza tecnica</strong><span>Officina mobile in tutte le Marche</span></span></a></li>
+                    <li><a href=""><i class="bi bi-chat-square-text" aria-hidden="true"></i><span><strong>Consulenza gratuita</strong><span>Sopralluogo e analisi esigenze</span></span></a></li>
+                    <li><a href=""><i class="bi bi-tag" aria-hidden="true"></i><span><strong>Usato garantito</strong><span>Macchine revisionate certificate</span></span></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <button type="button" aria-expanded="false" aria-controls="megaServizi" data-im-mega="megaServizi">
+              Prodotti <i class="bi bi-chevron-down im-caret" aria-hidden="true"></i>
+            </button>
+          </li>
+          <li><a href="/pages/news">News</a></li>
+          <li><a href="/contatti.aspx">Contatti</a></li>
+        </ul>
+      </nav>
+
+      <div class="im-cta-group">
+        <a href="tel:+390717451037" class="im-cta im-cta-phone" aria-label="Chiama Idromarche">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i><span>Richiedi Assistenza</span>
+        </a>
+        <a href="/contatti.aspx" class="im-cta im-cta-primary">
+          <i class="bi bi-send-fill" aria-hidden="true"></i><span>Preventivo gratuito</span>
+        </a>
+        <button class="im-burger" type="button"
+                data-bs-toggle="offcanvas" data-bs-target="#imOffcanvas"
+                aria-controls="imOffcanvas" aria-label="Apri menu di navigazione">
+          <i class="bi bi-list" style="font-size:1.6rem" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Banner notifica (opzionale, rimuovi se non serve) 
+  <div class="im-notice" role="status">⚙ Sito web in aggiornamento · Servizio commerciale e assistenza sempre attivi</div>
+  -->
+</header>
+
+<!-- =================== OFFCANVAS MOBILE =================== -->
+<aside class="offcanvas offcanvas-end im-offcanvas" tabindex="-1" id="imOffcanvas" aria-labelledby="imOffcanvasLabel">
+  <div class="offcanvas-header">
+    <h2 class="h6 m-0 text-uppercase" id="imOffcanvasLabel" style="letter-spacing:.08em;color:#ffd400">Menu</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Chiudi menu"></button>
+  </div>
+
+  <div class="offcanvas-body d-flex flex-column">
+    <ul class="im-mobile-list">
+      <li><a href="/pages/idromarche">Azienda</a></li>
+
+      <li>
+        <button class="im-mobile-toggle" type="button" aria-expanded="false" aria-controls="msNoleggio" data-im-msub="msNoleggio">
+          Noleggio <i class="bi bi-chevron-down" aria-hidden="true"></i>
+        </button>
+        <ul class="im-mobile-sub" id="msNoleggio">
+          <li><a href="/pages/noleggio-lungo">Lungo termine · 24-60 mesi</a></li>
+          <li><a href="/pages/noleggio-breve">Breve termine · 1-30 giorni</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <button class="im-mobile-toggle" type="button" aria-expanded="false" aria-controls="msServizi" data-im-msub="msServizi">
+          Servizi <i class="bi bi-chevron-down" aria-hidden="true"></i>
+        </button>
+        <ul class="im-mobile-sub" id="msServizi">
+          <li><a href="">Assistenza tecnica</a></li>
+          <li><a href="">Consulenza gratuita</a></li>
+          <li><a href="">Usato garantito</a></li>
+          
+          <li><a href="">Ricambi originali</a></li>
+          <li><a href="">Detergenti</a></li>
+          <li><a href="">Attrezzature pulizia</a></li>
+        </ul>
+      </li>
+
+      <li><a href="/pages/news">News</a></li>
+      <li><a href="/contatti.aspx">Contatti</a></li>
+    </ul>
+
+    <div class="im-mobile-cta">
+      <a href="/contatti.aspx" class="im-cta im-cta-primary"><i class="bi bi-send-fill" aria-hidden="true"></i>Preventivo gratuito</a>
+      <a href="tel:+390717451037" class="im-cta im-cta-phone" aria-label="Chiama Idromarche">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i><span>Richiedi Assistenza</span>
+        </a>
+    </div>
+
+    <div class="im-mobile-contacts">
+      <div>
+        <strong>Monte San Vito</strong>
+        <a href="https://www.google.com/maps/place/Idromarche+Team/@43.5830265,13.3067526,17z/data=!4m14!1m7!3m6!1s0x132d9d08ff2c8c69:0x5ed6052677876299!2sIdromarche+Team!8m2!3d43.5830265!4d13.3067526!16s%2Fg%2F11b6j0scz0!3m5!1s0x132d9d08ff2c8c69:0x5ed6052677876299!8m2!3d43.5830265!4d13.3067526!16s%2Fg%2F11b6j0scz0?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D">Strada Provinciale 76, n.6/A</a><br>
+        <a href="tel:+390717451037">071 7451037</a>
+      </div>
+      <div>
+        <strong>Civitanova Marche</strong>
+        <a href="https://www.google.com/maps/place/IDROMARCHE+TEAM+SRL+-+CIVITANOVA+MARCHE/@43.2852463,13.6782166,17z/data=!4m6!3m5!1s0x133273e44d7e458d:0x9545dae0df29717b!8m2!3d43.2852463!4d13.6782166!16s%2Fg%2F11nftd4bsm?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D">Via Enzo Ferrari, 83 (Zona ind. A)</a><br>
+        <a href="tel:+3907331870097">0733 1870097</a>
+      </div>
+      <div>
+        <strong>Email</strong>
+        <a href="mailto:info@idromarche.it">info@idromarche.it</a>
+      </div>
+    </div>
+
+    <div class="im-mobile-social" aria-label="Social Idromarche">
+      <a href="https://www.instagram.com/idromarche_team" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a href="https://www.facebook.com/idromarcheteam/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+      <a href="https://www.linkedin.com/company/idromarche-team-s-r-l/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</aside>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  (function(){
+    const nav = document.getElementById('imNav');
+
+    /* --- Scroll: ombra + auto-hide intelligente --- */
+    let lastY = window.scrollY;
+    let ticking = false;
+    function onScroll(){
+      const y = window.scrollY;
+      nav.classList.toggle('is-scrolled', y > 8);
+      // auto-hide solo dopo 200px e solo se nessun mega-menu è aperto
+      const megaOpen = document.querySelector('.im-mega.show');
+      if (!megaOpen && y > 200){
+        if (y > lastY + 6) nav.classList.add('is-hidden');
+        else if (y < lastY - 6) nav.classList.remove('is-hidden');
+      } else {
+        nav.classList.remove('is-hidden');
+      }
+      lastY = y;
+      ticking = false;
+    }
+    window.addEventListener('scroll', () => {
+      if (!ticking){ requestAnimationFrame(onScroll); ticking = true; }
+    }, {passive:true});
+
+    /* --- Mega menu desktop (hover + click + ESC + click esterno) --- */
+    const triggers = document.querySelectorAll('[data-im-mega]');
+    function closeAllMega(except){
+      document.querySelectorAll('.im-mega.show').forEach(m => {
+        if (m === except) return;
+        m.classList.remove('show');
+        const t = document.querySelector('[data-im-mega="'+m.id+'"]');
+        if (t) t.setAttribute('aria-expanded','false');
+      });
+    }
+    triggers.forEach(btn => {
+      const id = btn.getAttribute('data-im-mega');
+      const mega = document.getElementById(id);
+      const li = btn.closest('li');
+
+      btn.addEventListener('click', e => {
+        e.preventDefault();
+        const open = mega.classList.contains('show');
+        closeAllMega(open ? null : mega);
+        mega.classList.toggle('show', !open);
+        btn.setAttribute('aria-expanded', String(!open));
+      });
+      li.addEventListener('mouseenter', () => {
+        closeAllMega(mega);
+        mega.classList.add('show');
+        btn.setAttribute('aria-expanded','true');
+      });
+      li.addEventListener('mouseleave', () => {
+        mega.classList.remove('show');
+        btn.setAttribute('aria-expanded','false');
+      });
+    });
+    document.addEventListener('click', e => {
+      if (!e.target.closest('.im-menu')) closeAllMega();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeAllMega();
+    });
+
+    /* --- Sub-menu mobile (offcanvas) --- */
+    document.querySelectorAll('[data-im-msub]').forEach(btn => {
+      const sub = document.getElementById(btn.getAttribute('data-im-msub'));
+      btn.addEventListener('click', () => {
+        const open = sub.classList.toggle('show');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    });
+  })();
+</script>
+</body>
+</html>

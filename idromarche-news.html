@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>News & Approfondimenti — Idromarche Team</title>
+<meta name="description" content="Novità, guide tecniche e aggiornamenti dal mondo del cleaning industriale. Idromarche Team." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-news">
+<!-- =================== NAVBAR =================== -->
+<header class="im-nav" id="imNav" role="banner">
+
+  <!-- Topbar utility -->
+  <div class="im-topbar" aria-label="Contatti rapidi">
+    <div class="container-xxl im-topbar-inner">
+      <div class="im-topbar-contacts">
+        <span><i class="bi bi-telephone-fill" aria-hidden="true"></i><strong>Monte San Vito:</strong>
+          <a href="tel:+390717451037">071 7451037</a></span>
+        <span class="im-sep" aria-hidden="true">|</span>
+        <span><i class="bi bi-telephone-fill" aria-hidden="true"></i><strong>Civitanova Marche:</strong>
+          <a href="tel:+3907331870097">0733 1870097</a></span>
+      </div>
+      <div class="im-topbar-right">
+        <a href="mailto:info@idromarche.it"><i class="bi bi-envelope-fill" aria-hidden="true"></i> info@idromarche.it</a>
+        <div class="im-topbar-social" aria-label="Social Idromarche">
+          <a href="https://www.instagram.com/idromarche_team" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com/idromarcheteam/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/company/idromarche-team-s-r-l/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main bar -->
+  <div class="im-main">
+    <div class="container-xxl im-main-inner">
+
+      <a href="/" class="im-brand" aria-label="Idromarche · Home">
+        <img src="https://i.ibb.co/ynRtK8Bc/Logo.png" alt="Idromarche · pulizia industriale Marche">
+      </a>
+
+      <nav aria-label="Navigazione principale" class="d-none d-lg-block">
+        <ul class="im-menu">
+          <li><a href="/pages/idromarche">Azienda</a></li>
+
+          <li>
+            <button type="button" aria-expanded="false" aria-controls="megaNoleggio" data-im-mega="megaNoleggio">
+              Noleggio <i class="bi bi-chevron-down im-caret" aria-hidden="true"></i>
+            </button>
+            <div class="im-mega" id="megaNoleggio" role="region" aria-label="Servizi di noleggio">
+              <div class="im-mega-grid">
+                <div>
+                  <h6>Soluzioni</h6>
+                  <ul>
+                    <li><a href="/pages/noleggio-lungo">
+                      <i class="bi bi-calendar-check" aria-hidden="true"></i>
+                      <span><strong>Lungo termine · 24-60 mesi</strong>
+                      <span>Canone fisso, manutenzione inclusa, 100% deducibile</span></span>
+                    </a></li>
+                    <li><a href="/pages/noleggio-breve">
+                      <i class="bi bi-lightning-charge" aria-hidden="true"></i>
+                      <span><strong>Breve termine · 1-30 giorni</strong>
+                      <span>Macchina pronta in 24h con consegna in cantiere</span></span>
+                    </a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <button type="button" aria-expanded="false" aria-controls="megaServizi" data-im-mega="megaServizi">
+              Servizi <i class="bi bi-chevron-down im-caret" aria-hidden="true"></i>
+            </button>
+            <div class="im-mega" id="megaServizi" role="region" aria-label="Servizi tecnici">
+              <div class="im-mega-grid">
+                <div>
+                  <h6>magazzino</h6>
+                  <ul>
+                    <li><a href=""><i class="bi bi-tools" aria-hidden="true"></i><span><strong>Ricambi</strong><span>100% certificati</span></span></a></li>
+                    <li><a href=""><i class="bi bi-gear-wide-connected" aria-hidden="true"></i><span><strong>Detergenza</strong><span>Per qualsiasi tipo di sporco</span></span></a></li>
+                    <li><a href=""><i class="bi bi-gear-wide-connected" aria-hidden="true"></i><span><strong>Attrezzatura Pulizia</strong><span>Per aiutarti a pulire meglio</span></span></a></li>
+                  </ul>
+                </div>
+                <div>
+                  <h6>supporto</h6>
+                  <ul>
+                    <li><a href=""><i class="bi bi-tools" aria-hidden="true"></i><span><strong>Assistenza tecnica</strong><span>Officina mobile in tutte le Marche</span></span></a></li>
+                    <li><a href=""><i class="bi bi-chat-square-text" aria-hidden="true"></i><span><strong>Consulenza gratuita</strong><span>Sopralluogo e analisi esigenze</span></span></a></li>
+                    <li><a href=""><i class="bi bi-tag" aria-hidden="true"></i><span><strong>Usato garantito</strong><span>Macchine revisionate certificate</span></span></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <button type="button" aria-expanded="false" aria-controls="megaServizi" data-im-mega="megaServizi">
+              Prodotti <i class="bi bi-chevron-down im-caret" aria-hidden="true"></i>
+            </button>
+          </li>
+          <li><a href="/pages/news">News</a></li>
+          <li><a href="/contatti.aspx">Contatti</a></li>
+        </ul>
+      </nav>
+
+      <div class="im-cta-group">
+        <a href="tel:+390717451037" class="im-cta im-cta-phone" aria-label="Chiama Idromarche">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i><span>Richiedi Assistenza</span>
+        </a>
+        <a href="/contatti.aspx" class="im-cta im-cta-primary">
+          <i class="bi bi-send-fill" aria-hidden="true"></i><span>Preventivo gratuito</span>
+        </a>
+        <button class="im-burger" type="button"
+                data-bs-toggle="offcanvas" data-bs-target="#imOffcanvas"
+                aria-controls="imOffcanvas" aria-label="Apri menu di navigazione">
+          <i class="bi bi-list" style="font-size:1.6rem" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Banner notifica (opzionale, rimuovi se non serve) 
+  <div class="im-notice" role="status">⚙ Sito web in aggiornamento · Servizio commerciale e assistenza sempre attivi</div>
+  -->
+</header>
+
+<!-- =================== OFFCANVAS MOBILE =================== -->
+<aside class="offcanvas offcanvas-end im-offcanvas" tabindex="-1" id="imOffcanvas" aria-labelledby="imOffcanvasLabel">
+  <div class="offcanvas-header">
+    <h2 class="h6 m-0 text-uppercase" id="imOffcanvasLabel" style="letter-spacing:.08em;color:#ffd400">Menu</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Chiudi menu"></button>
+  </div>
+
+  <div class="offcanvas-body d-flex flex-column">
+    <ul class="im-mobile-list">
+      <li><a href="/pages/idromarche">Azienda</a></li>
+
+      <li>
+        <button class="im-mobile-toggle" type="button" aria-expanded="false" aria-controls="msNoleggio" data-im-msub="msNoleggio">
+          Noleggio <i class="bi bi-chevron-down" aria-hidden="true"></i>
+        </button>
+        <ul class="im-mobile-sub" id="msNoleggio">
+          <li><a href="/pages/noleggio-lungo">Lungo termine · 24-60 mesi</a></li>
+          <li><a href="/pages/noleggio-breve">Breve termine · 1-30 giorni</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <button class="im-mobile-toggle" type="button" aria-expanded="false" aria-controls="msServizi" data-im-msub="msServizi">
+          Servizi <i class="bi bi-chevron-down" aria-hidden="true"></i>
+        </button>
+        <ul class="im-mobile-sub" id="msServizi">
+          <li><a href="">Assistenza tecnica</a></li>
+          <li><a href="">Consulenza gratuita</a></li>
+          <li><a href="">Usato garantito</a></li>
+          
+          <li><a href="">Ricambi originali</a></li>
+          <li><a href="">Detergenti</a></li>
+          <li><a href="">Attrezzature pulizia</a></li>
+        </ul>
+      </li>
+
+      <li><a href="/pages/news">News</a></li>
+      <li><a href="/contatti.aspx">Contatti</a></li>
+    </ul>
+
+    <div class="im-mobile-cta">
+      <a href="/contatti.aspx" class="im-cta im-cta-primary"><i class="bi bi-send-fill" aria-hidden="true"></i>Preventivo gratuito</a>
+      <a href="tel:+390717451037" class="im-cta im-cta-phone" aria-label="Chiama Idromarche">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i><span>Richiedi Assistenza</span>
+        </a>
+    </div>
+
+    <div class="im-mobile-contacts">
+      <div>
+        <strong>Monte San Vito</strong>
+        <a href="https://www.google.com/maps/place/Idromarche+Team/@43.5830265,13.3067526,17z/data=!4m14!1m7!3m6!1s0x132d9d08ff2c8c69:0x5ed6052677876299!2sIdromarche+Team!8m2!3d43.5830265!4d13.3067526!16s%2Fg%2F11b6j0scz0!3m5!1s0x132d9d08ff2c8c69:0x5ed6052677876299!8m2!3d43.5830265!4d13.3067526!16s%2Fg%2F11b6j0scz0?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D">Strada Provinciale 76, n.6/A</a><br>
+        <a href="tel:+390717451037">071 7451037</a>
+      </div>
+      <div>
+        <strong>Civitanova Marche</strong>
+        <a href="https://www.google.com/maps/place/IDROMARCHE+TEAM+SRL+-+CIVITANOVA+MARCHE/@43.2852463,13.6782166,17z/data=!4m6!3m5!1s0x133273e44d7e458d:0x9545dae0df29717b!8m2!3d43.2852463!4d13.6782166!16s%2Fg%2F11nftd4bsm?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D">Via Enzo Ferrari, 83 (Zona ind. A)</a><br>
+        <a href="tel:+3907331870097">0733 1870097</a>
+      </div>
+      <div>
+        <strong>Email</strong>
+        <a href="mailto:info@idromarche.it">info@idromarche.it</a>
+      </div>
+    </div>
+
+    <div class="im-mobile-social" aria-label="Social Idromarche">
+      <a href="https://www.instagram.com/idromarche_team" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a href="https://www.facebook.com/idromarcheteam/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+      <a href="https://www.linkedin.com/company/idromarche-team-s-r-l/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</aside>
+
+
+<!-- =========================
+     HERO
+========================= -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <span class="eyebrow">News &amp; Approfondimenti</span>
+      <h1>Tutto il mondo<br>del <span class="accent">cleaning industriale.</span></h1>
+      <p class="lead">Guide tecniche, novità di prodotto, consigli operativi e aggiornamenti dal settore. Idromarche Team a fianco dei professionisti, anche fuori dall'officina.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     FILTER BAR
+========================= -->
+<div class="filter-section" id="filterBar">
+  <div class="container">
+    <div class="filter-inner">
+
+      <!-- Mostra tutto -->
+      <button class="filter-all-btn active" data-filter="all" id="filterAll">
+        Mostra tutto
+      </button>
+
+      <!-- MACRO: Pulizia -->
+      <div class="filter-macro" id="macroPulizia">
+        <button class="filter-macro-btn" data-macro="pulizia">
+          Pulizia
+          <svg class="filter-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="filter-sub">
+          <button class="filter-sub-item" data-filter="lavapavimenti">Lavapavimenti</button>
+          <button class="filter-sub-item" data-filter="spazzatrici">Spazzatrici</button>
+          <button class="filter-sub-item" data-filter="idropulitrici">Idropulitrici</button>
+          <button class="filter-sub-item" data-filter="aspiratori">Aspiratori industriali</button>
+          <button class="filter-sub-item" data-filter="detergenti">Detergenti professionali</button>
+        </div>
+      </div>
+
+      <!-- MACRO: Comfort -->
+      <div class="filter-macro" id="macroComfort">
+        <button class="filter-macro-btn" data-macro="comfort">
+          Comfort
+          <svg class="filter-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="filter-sub">
+          <button class="filter-sub-item" data-filter="raffrescamento">Raffrescamento</button>
+          <button class="filter-sub-item" data-filter="riscaldamento">Riscaldamento</button>
+          <button class="filter-sub-item" data-filter="ventilazione">Ventilazione industriale</button>
+          <button class="filter-sub-item" data-filter="climatizzazione">Climatizzazione</button>
+        </div>
+      </div>
+
+      <!-- MACRO: Logistica -->
+      <div class="filter-macro" id="macroLogistica">
+        <button class="filter-macro-btn" data-macro="logistica">
+          Logistica
+          <svg class="filter-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="filter-sub">
+          <button class="filter-sub-item" data-filter="trasportatori">Trasportatori elettrici</button>
+          <button class="filter-sub-item" data-filter="carrelli">Carrelli e transpallet</button>
+          <button class="filter-sub-item" data-filter="sollevatori">Sollevatori</button>
+          <button class="filter-sub-item" data-filter="magazzino">Attrezzature magazzino</button>
+        </div>
+      </div>
+
+      <div class="filter-macro" id="macroLogistica">
+        <button class="filter-macro-btn" data-macro="logistica">
+          Idromarche Team
+          <svg class="filter-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="filter-sub">
+          <button class="filter-sub-item" data-filter="trasportatori">Trasportatori elettrici</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Barra filtro attivo -->
+<div class="active-filter-bar" id="activeFilterBar">
+  <div class="container">
+    <div class="active-filter-inner">
+      <div class="active-filter-tag">
+        <span id="activeFilterLabel">—</span>
+        <span class="remove-filter" id="removeFilter" title="Rimuovi filtro">&#x2715;</span>
+      </div>
+      <span class="filter-count" id="filterCount"></span>
+    </div>
+  </div>
+</div>
+
+<!-- =========================
+     NEWS GRID
+========================= -->
+<section class="news-section">
+  <div class="container">
+    <div class="news-grid" id="newsGrid">
+
+      <!-- CARD 1 -->
+      <article class="news-card" data-categories="lavapavimenti pulizia">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/4197491/pexels-photo-4197491.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Come scegliere il lavapavimenti giusto per la tua azienda" loading="lazy">
+          <span class="news-card-cat">Lavapavimenti</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>12 Mag 2026</span>
+            <span class="dot"></span>
+            <span>5 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Come scegliere il lavapavimenti giusto per la tua azienda: guida completa</h3>
+          <p class="news-card-excerpt">Superfici, volumi di sporco, autonomia e budget: tutti i parametri da valutare prima di acquistare o noleggiare un lavapavimenti industriale.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="news-card" data-categories="spazzatrici pulizia">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/6195087/pexels-photo-6195087.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Spazzatrici industriali: uomo a bordo o a pedinamento?" loading="lazy">
+          <span class="news-card-cat">Spazzatrici</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>28 Apr 2026</span>
+            <span class="dot"></span>
+            <span>4 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Spazzatrici industriali: uomo a bordo o a pedinamento? Confronto tecnico</h3>
+          <p class="news-card-excerpt">Due configurazioni, due filosofie operative. Ti aiutiamo a capire quale si adatta meglio ai tuoi spazi e alla tua frequenza di pulizia.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="news-card" data-categories="raffrescamento comfort">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/3769138/pexels-photo-3769138.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Raffrescamento evaporativo in capannone: funziona davvero?" loading="lazy">
+          <span class="news-card-cat">Raffrescamento</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>15 Apr 2026</span>
+            <span class="dot"></span>
+            <span>6 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Raffrescamento evaporativo in capannone: funziona davvero?</h3>
+          <p class="news-card-excerpt">Un'analisi onesta dei sistemi di raffrescamento adiabatico per ambienti industriali: efficienza, limiti, costi operativi e quando conviene davvero.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 4 -->
+      <article class="news-card" data-categories="trasportatori logistica">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/1267338/pexels-photo-1267338.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Trasportatori elettrici per magazzino: vantaggi e modelli" loading="lazy">
+          <span class="news-card-cat">Logistica</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>3 Apr 2026</span>
+            <span class="dot"></span>
+            <span>5 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Trasportatori elettrici per magazzino: i modelli più richiesti nel 2026</h3>
+          <p class="news-card-excerpt">Dal carro portabobine agli AGV semi-automatici: una panoramica delle soluzioni di movimentazione più adottate nelle realtà produttive marchigiane.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 5 -->
+      <article class="news-card" data-categories="idropulitrici pulizia">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Idropulitrici industriali: acqua fredda o acqua calda?" loading="lazy">
+          <span class="news-card-cat">Idropulitrici</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>20 Mar 2026</span>
+            <span class="dot"></span>
+            <span>7 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Idropulitrici industriali: acqua fredda o acqua calda? Quando cambia tutto</h3>
+          <p class="news-card-excerpt">Non tutte le applicazioni di pulizia ad alta pressione sono uguali. Scopri perché la temperatura dell'acqua può fare la differenza tra un'operazione efficiente e una inefficace.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 6 -->
+      <article class="news-card" data-categories="riscaldamento comfort">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/1108572/pexels-photo-1108572.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Riscaldamento industriale a gas o elettrico" loading="lazy">
+          <span class="news-card-cat">Riscaldamento</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>8 Mar 2026</span>
+            <span class="dot"></span>
+            <span>5 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Riscaldamento industriale a gas o elettrico: quale scegliere per il tuo capannone?</h3>
+          <p class="news-card-excerpt">Costi di esercizio, installazione, efficienza energetica e normativa: una guida pratica per fare la scelta giusta prima dell'inverno.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 7 -->
+      <article class="news-card" data-categories="detergenti pulizia">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/4099355/pexels-photo-4099355.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Detergenti professionali per pavimenti industriali" loading="lazy">
+          <span class="news-card-cat">Detergenti</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>22 Feb 2026</span>
+            <span class="dot"></span>
+            <span>4 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Detergenti professionali: come scegliere il prodotto giusto per ogni tipo di pavimento</h3>
+          <p class="news-card-excerpt">Resina, cemento, piastrelle industriali o gres: ogni superficie richiede un detergente specifico. Sbagliare prodotto significa consumare di più e pulire di meno.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 8 -->
+      <article class="news-card" data-categories="magazzino logistica">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/1427541/pexels-photo-1427541.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Attrezzature per magazzino: cosa non può mancare" loading="lazy">
+          <span class="news-card-cat">Magazzino</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>10 Feb 2026</span>
+            <span class="dot"></span>
+            <span>6 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Attrezzature per magazzino: la dotazione minima per lavorare in sicurezza e con efficienza</h3>
+          <p class="news-card-excerpt">Dalla movimentazione al controllo delle scorte, passando per la segnaletica e i DPI: tutto ciò che un magazzino operativo non può permettersi di non avere.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 9 -->
+      <article class="news-card" data-categories="aspiratori pulizia">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/4792485/pexels-photo-4792485.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Aspiratori industriali: tipologie e applicazioni" loading="lazy">
+          <span class="news-card-cat">Aspiratori</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>28 Gen 2026</span>
+            <span class="dot"></span>
+            <span>5 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Aspiratori industriali: tipologie, filtri e applicazioni nelle produzioni manifatturiere</h3>
+          <p class="news-card-excerpt">Polveri fini, trucioli, liquidi o materiali pesanti: ogni contesto produttivo ha il suo aspiratore ideale. Come orientarsi in un mercato sempre più vasto.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 10 -->
+      <article class="news-card" data-categories="ventilazione comfort">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/3825539/pexels-photo-3825539.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Ventilazione industriale: benessere termico e produttività" loading="lazy">
+          <span class="news-card-cat">Ventilazione</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>14 Gen 2026</span>
+            <span class="dot"></span>
+            <span>4 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Ventilazione industriale: come il benessere termico impatta sulla produttività dei tuoi dipendenti</h3>
+          <p class="news-card-excerpt">Studi confermano che oltre 25°C la produttività cala fino al 20%. Scopri le soluzioni di ventilazione che le aziende marchigiane stanno adottando.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 11 -->
+      <article class="news-card" data-categories="carrelli logistica">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/1004409/pexels-photo-1004409.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Transpallet elettrici: normativa sicurezza 2026" loading="lazy">
+          <span class="news-card-cat">Carrelli</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>5 Gen 2026</span>
+            <span class="dot"></span>
+            <span>6 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Transpallet elettrici: aggiornamento normativa sicurezza 2026 e obblighi per le aziende</h3>
+          <p class="news-card-excerpt">Le nuove disposizioni europee sulla movimentazione di carichi con mezzi semoventi: cosa cambia, chi è obbligato e come mettersi in regola in modo semplice.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 12 -->
+      <article class="news-card" data-categories="lavapavimenti pulizia">
+        <div class="news-card-img">
+          <img src="https://images.pexels.com/photos/6195085/pexels-photo-6195085.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Noleggio lavapavimenti: quando conviene rispetto all'acquisto" loading="lazy">
+          <span class="news-card-cat">Lavapavimenti</span>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>18 Dic 2025</span>
+            <span class="dot"></span>
+            <span>5 min lettura</span>
+          </div>
+          <h3 class="news-card-title">Noleggio lavapavimenti vs acquisto: quando conviene una formula e quando l'altra</h3>
+          <p class="news-card-excerpt">Frequenza d'uso, disponibilità di budget, deducibilità fiscale e manutenzione: analizziamo i due scenari con numeri reali per aiutarti a scegliere.</p>
+          <a href="#" class="news-card-link">
+            Leggi l'articolo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Stato vuoto (nascosto di default) -->
+      <div class="news-empty" id="newsEmpty" style="display:none">
+        <p>Nessun articolo trovato per questa categoria.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     CTA FINALE
+========================= -->
+<section class="cta-final">
+  <div class="container">
+    <span class="eyebrow">Hai bisogno di consulenza?</span>
+    <h2 style="margin-top:18px">Parla con un nostro <span style="color:var(--yellow)">esperto tecnico.</span></h2>
+    <p>Non trovi risposta in un articolo? Contattaci: ti aiutiamo a scegliere la soluzione giusta per la tua realtà.</p>
+    <a href="#" class="btn btn-primary" style="margin:6px">Richiedi consulenza gratuita</a>
+    <a href="#" class="btn btn-outline" style="margin:6px">Scopri i nostri servizi</a>
+  </div>
+</section>
+
+<script>
+(function(){
+  /* ---- State ---- */
+  var currentFilter = 'all';
+
+  /* ---- DOM refs ---- */
+  var allBtn = document.getElementById('filterAll');
+  var macros = document.querySelectorAll('.filter-macro');
+  var subItems = document.querySelectorAll('.filter-sub-item');
+  var cards = document.querySelectorAll('.news-card');
+  var emptyMsg = document.getElementById('newsEmpty');
+  var activeBar = document.getElementById('activeFilterBar');
+  var activeLabel = document.getElementById('activeFilterLabel');
+  var filterCount = document.getElementById('filterCount');
+  var removeBtn = document.getElementById('removeFilter');
+
+  /* ---- Category label map ---- */
+  var labelMap = {
+    lavapavimenti: 'Lavapavimenti',
+    spazzatrici: 'Spazzatrici',
+    idropulitrici: 'Idropulitrici',
+    aspiratori: 'Aspiratori industriali',
+    detergenti: 'Detergenti',
+    raffrescamento: 'Raffrescamento',
+    riscaldamento: 'Riscaldamento',
+    ventilazione: 'Ventilazione',
+    climatizzazione: 'Climatizzazione',
+    trasportatori: 'Trasportatori elettrici',
+    carrelli: 'Carrelli e transpallet',
+    sollevatori: 'Sollevatori',
+    magazzino: 'Magazzino'
+  };
+
+  /* ---- Apply filter ---- */
+  function applyFilter(filter){
+    currentFilter = filter;
+    var visible = 0;
+
+    cards.forEach(function(card){
+      if(card.id === 'newsEmpty') return;
+      var cats = (card.getAttribute('data-categories') || '').split(' ');
+      var show = (filter === 'all') || cats.indexOf(filter) !== -1;
+      card.setAttribute('data-hidden', show ? 'false' : 'true');
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+
+    /* empty state */
+    emptyMsg.style.display = (visible === 0) ? 'block' : 'none';
+
+    /* active filter bar */
+    if(filter === 'all'){
+      activeBar.classList.remove('visible');
+    } else {
+      activeBar.classList.add('visible');
+      activeLabel.textContent = labelMap[filter] || filter;
+      filterCount.textContent = visible + (visible === 1 ? ' articolo' : ' articoli');
+    }
+
+    /* button states */
+    allBtn.classList.toggle('active', filter === 'all');
+
+    subItems.forEach(function(item){
+      item.classList.toggle('active', item.getAttribute('data-filter') === filter);
+    });
+
+    /* macro has-active state */
+    macros.forEach(function(macro){
+      var btns = macro.querySelectorAll('.filter-sub-item');
+      var anyActive = false;
+      btns.forEach(function(b){ if(b.classList.contains('active')) anyActive = true; });
+      macro.classList.toggle('has-active', anyActive);
+    });
+  }
+
+  /* ---- Toggle macro dropdown ---- */
+  function closeMacros(except){
+    macros.forEach(function(macro){
+      if(macro !== except) macro.classList.remove('open');
+    });
+  }
+
+  macros.forEach(function(macro){
+    var btn = macro.querySelector('.filter-macro-btn');
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var wasOpen = macro.classList.contains('open');
+      closeMacros(null);
+      if(!wasOpen) macro.classList.add('open');
+    });
+  });
+
+  /* Close on outside click */
+  document.addEventListener('click', function(){ closeMacros(null); });
+
+  /* ---- Sub-item click ---- */
+  subItems.forEach(function(item){
+    item.addEventListener('click', function(e){
+      e.stopPropagation();
+      var filter = item.getAttribute('data-filter');
+      applyFilter(filter);
+      closeMacros(null);
+    });
+  });
+
+  /* ---- All button ---- */
+  allBtn.addEventListener('click', function(){
+    applyFilter('all');
+    closeMacros(null);
+  });
+
+  /* ---- Remove active filter ---- */
+  removeBtn.addEventListener('click', function(){
+    applyFilter('all');
+  });
+
+  /* ---- Init ---- */
+  applyFilter('all');
+})();
+</script>
+
+<footer class="im-footer" role="contentinfo">
+  <div class="im-footer__inner">
+
+    <!-- NEWSLETTER 
+    <section class="im-newsletter" aria-labelledby="nl-title">
+      <div>
+        <span class="im-newsletter__eyebrow">NEWSLETTER · 4.000+ ISCRITTI</span>
+        <h2 id="nl-title" class="im-newsletter__title">Resta aggiornato<br>sul mondo Idromarche</h2>
+        <p class="im-newsletter__text">
+          Unisciti a oltre <strong>4.000 professionisti</strong> che ricevono in anteprima promozioni,
+          aggiornamenti di settore e novità sui macchinari professionali. Una sola email al mese, zero spam.
+        </p>
+      </div>
+      <form class="im-newsletter__form" action="#" method="post" novalidate>
+        <div class="im-newsletter__row">
+          <input
+            type="email"
+            class="im-newsletter__input"
+            placeholder="Inserisci la tua e-mail aziendale"
+            aria-label="Indirizzo e-mail"
+            required>
+          <button type="submit" class="im-newsletter__btn">
+            Iscriviti
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+        <label class="im-newsletter__consent">
+          <input type="checkbox" required>
+          <span>Dichiaro di aver letto e accettato l’<a href="/privacy-policy">informativa sul trattamento dei dati personali</a>.</span>
+        </label>
+      </form>
+    </section>-->
+
+    <!-- MAIN GRID -->
+    <div class="im-grid">
+
+      <!-- BRAND -->
+      <div class="im-about-col">
+        <a style="display: block; text-align: left;">
+          <img src="https://i.ibb.co/ynRtK8Bc/Logo.png" alt="Idromarche · pulizia industriale Marche" style="width: 350px; height: auto;">
+        </a>
+        <p class="im-about">
+          Da oltre 30 anni partner di aziende, industrie e professionisti nel cleaning professionale.
+          Vendita, noleggio, assistenza tecnica e consulenza su macchinari di pulizia industriale.
+        </p>
+        <div class="im-social" aria-label="Social Idromarche">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M13 22v-8h3l1-4h-4V7.5c0-1.2.4-2 2-2h2V2.2C16.7 2.1 15.7 2 14.5 2 11.8 2 10 3.7 10 6.7V10H7v4h3v8h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 8.5 2.6 8.9 2.6 12s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8.1a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zm6.3-8.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4V9.5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- CONTATTI -->
+      <div class="im-col">
+        <h4>Contatti</h4>
+        <div class="im-sede">
+          <span class="im-sede__label">E-mail</span>
+          <p><a href="mailto:info@idromarche.it">info@idromarche.it</a></p>
+        </div>
+
+        <div class="im-sede">
+          <span class="im-sede__label">Sede legale e operativa</span>
+          <div class="im-sede__city">Monte San Vito (AN)</div>
+          <p>
+            Via Strada Provinciale 76 n. 6/A<br>
+            60037 — Monte San Vito (AN)<br>
+            <a href="tel:+390717451037">Tel. +39 071 7451037</a><br>
+            Fax +39 071 7451029
+          </p>
+        </div>
+
+        <div class="im-sede">
+          <span class="im-sede__label">Sede operativa</span>
+          <div class="im-sede__city">Civitanova Marche (MC)</div>
+          <p>
+            Via Enzo Ferrari 83 — Z. Ind. A<br>
+            62012 — Civitanova Marche (MC)<br>
+            <a href="tel:+390733187097">Tel. +39 0733 187 0097</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- LINK RAPIDI -->
+      <div class="im-col">
+        <h4>Link rapidi</h4>
+        <ul class="im-links">
+          <li><a href="/azienda">Azienda</a></li>
+          <li><a href="/noleggio-lungo-termine">Noleggio lungo termine</a></li>
+          <li><a href="/noleggio-breve-termine">Noleggio breve termine</a></li>
+          <li><a href="/vendita">Vendita macchinari</a></li>
+          <li><a href="/assistenza">Assistenza tecnica</a></li>
+          <li><a href="/ricambi">Ricambi e detergenti</a></li>
+          <li><a href="/contatti">Contatti</a></li>
+        </ul>
+      </div>
+
+      <!-- SETTORI / SERVIZI 
+      <div class="im-col">
+        <h4>Settori serviti</h4>
+        <ul class="im-links">
+          <li><a href="/settori/industria">Industria</a></li>
+          <li><a href="/settori/logistica">Logistica e magazzini</a></li>
+          <li><a href="/settori/automotive">Automotive</a></li>
+          <li><a href="/settori/gdo">GDO e retail</a></li>
+          <li><a href="/settori/edilizia">Edilizia</a></li>
+          <li><a href="/settori/imprese-pulizia">Imprese di pulizia</a></li>
+          <li><a href="/settori/pubblica-amministrazione">Pubblica amministrazione</a></li>
+        </ul>
+      </div>-->
+
+    </div>
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="im-bottom">
+    <div class="im-bottom__inner">
+      <div class="im-legal">
+        © 2026 <strong>Idromarche Team srl unipersonale</strong> · C.F./P.IVA 02605230420 · Capitale Sociale Versato € 25.000 i.v.<br>
+        Iscrizione CC.I.AA di Ancona — REA n. 200939 del 13/09/2013
+      </div>
+      <nav class="im-policy" aria-label="Policy legali">
+        <a href="https://www.idromarche.it/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>
+        <a href="https://www.idromarche.it/cookie-policy" target="_blank" rel="noopener">Cookie Policy</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  (function(){
+    const nav = document.getElementById('imNav');
+
+    /* --- Scroll: ombra + auto-hide intelligente --- */
+    let lastY = window.scrollY;
+    let ticking = false;
+    function onScroll(){
+      const y = window.scrollY;
+      nav.classList.toggle('is-scrolled', y > 8);
+      // auto-hide solo dopo 200px e solo se nessun mega-menu è aperto
+      const megaOpen = document.querySelector('.im-mega.show');
+      if (!megaOpen && y > 200){
+        if (y > lastY + 6) nav.classList.add('is-hidden');
+        else if (y < lastY - 6) nav.classList.remove('is-hidden');
+      } else {
+        nav.classList.remove('is-hidden');
+      }
+      lastY = y;
+      ticking = false;
+    }
+    window.addEventListener('scroll', () => {
+      if (!ticking){ requestAnimationFrame(onScroll); ticking = true; }
+    }, {passive:true});
+
+    /* --- Mega menu desktop (hover + click + ESC + click esterno) --- */
+    const triggers = document.querySelectorAll('[data-im-mega]');
+    function closeAllMega(except){
+      document.querySelectorAll('.im-mega.show').forEach(m => {
+        if (m === except) return;
+        m.classList.remove('show');
+        const t = document.querySelector('[data-im-mega="'+m.id+'"]');
+        if (t) t.setAttribute('aria-expanded','false');
+      });
+    }
+    triggers.forEach(btn => {
+      const id = btn.getAttribute('data-im-mega');
+      const mega = document.getElementById(id);
+      const li = btn.closest('li');
+
+      btn.addEventListener('click', e => {
+        e.preventDefault();
+        const open = mega.classList.contains('show');
+        closeAllMega(open ? null : mega);
+        mega.classList.toggle('show', !open);
+        btn.setAttribute('aria-expanded', String(!open));
+      });
+      li.addEventListener('mouseenter', () => {
+        closeAllMega(mega);
+        mega.classList.add('show');
+        btn.setAttribute('aria-expanded','true');
+      });
+      li.addEventListener('mouseleave', () => {
+        mega.classList.remove('show');
+        btn.setAttribute('aria-expanded','false');
+      });
+    });
+    document.addEventListener('click', e => {
+      if (!e.target.closest('.im-menu')) closeAllMega();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeAllMega();
+    });
+
+    /* --- Sub-menu mobile (offcanvas) --- */
+    document.querySelectorAll('[data-im-msub]').forEach(btn => {
+      const sub = document.getElementById(btn.getAttribute('data-im-msub'));
+      btn.addEventListener('click', () => {
+        const open = sub.classList.toggle('show');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    });
+  })();
+</script>
+</body>
+</html>
